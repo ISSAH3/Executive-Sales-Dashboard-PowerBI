@@ -1,4 +1,5 @@
 # 📊 Executive Sales Dashboard | Power BI
+![Dashboard Overview](https://github.com/ISSAH3/Executive-Sales-Dashboard-PowerBI/blob/main/Dashboard%20Overview.png)
 
 ## 📌 Project Overview
 This project is an interactive Executive Sales Dashboard built using Microsoft Power BI and the Sample Superstore dataset.
